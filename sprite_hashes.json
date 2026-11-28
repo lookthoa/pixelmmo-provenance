@@ -28303,5 +28303,10 @@
     "path": "ui/icons/joystick_base.png",
     "sha256": "20b278caef2f8e87693caaaa8acf17e6b04137d6d0d57e1ffcaceb9119153682",
     "size": 22628
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_top.png",
+    "sha256": "44c43ca46c173ac82f06422989951c1e0e65c3aff522c2a6dfb74a68f468a5fc",
+    "size": 7440
   }
 ]
