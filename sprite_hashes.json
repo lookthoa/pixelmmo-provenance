@@ -28308,5 +28308,175 @@
     "path": "items/icon3d/mage_cloth_set_top.png",
     "sha256": "44c43ca46c173ac82f06422989951c1e0e65c3aff522c2a6dfb74a68f468a5fc",
     "size": 7440
+  },
+  {
+    "path": "actors/outfits/knight_set_bottom/icon.png",
+    "sha256": "24e6eb7fb4e722743f030054e3193867aa180e0bdeca03897c704745761beaee",
+    "size": 5072
+  },
+  {
+    "path": "actors/outfits/knight_set_hat/icon.png",
+    "sha256": "3338b1e247d610549174b782f49e68113bd6cf1251d05dc141e9ba930394b3be",
+    "size": 5538
+  },
+  {
+    "path": "actors/outfits/knight_set_shoes/icon.png",
+    "sha256": "9e66f7b2b9e2c2b43e183380a0f029c988466206f08f5b2a9f9a1dd59d83df55",
+    "size": 6061
+  },
+  {
+    "path": "actors/outfits/knight_set_top/icon.png",
+    "sha256": "a3a98fda5ed3e29b5c0e9b799b4a51521bf751b796778ab9c44c6bea9d91d381",
+    "size": 6550
+  },
+  {
+    "path": "actors/outfits/mage_set_bottom/icon.png",
+    "sha256": "b6d2ee69f91e9ccc290e580636a09aaccbd80562e70f2ec1d6f7e7de0bd7e968",
+    "size": 3322
+  },
+  {
+    "path": "actors/outfits/mage_set_hat/icon.png",
+    "sha256": "c63156e1e732f464babb0bacc9c9cd874bf17ec1cc1f681782847c1ed386757f",
+    "size": 4345
+  },
+  {
+    "path": "actors/outfits/mage_set_shoes/icon.png",
+    "sha256": "c2411004783f4de31154859acc8b0f3401aed3debbca9e2f1bd2a08237a59962",
+    "size": 4072
+  },
+  {
+    "path": "actors/outfits/mage_set_top/icon.png",
+    "sha256": "64a39668a2cb649b10503a9929bb42ca7b56b082a5de2a73161595b3c4bd8fe4",
+    "size": 5296
+  },
+  {
+    "path": "actors/outfits/ninja_set_bottom/icon.png",
+    "sha256": "8bebc51624c1339e4b86fe59f10e33c47316189a5f1bed0fd2b6c6520dcaacf4",
+    "size": 3981
+  },
+  {
+    "path": "actors/outfits/ninja_set_hat/icon.png",
+    "sha256": "0c37b527020f28646755ef11fc102a8ef259b978fec8bd9ee889c07fac7c02fb",
+    "size": 4019
+  },
+  {
+    "path": "actors/outfits/ninja_set_shoes/icon.png",
+    "sha256": "a9d7bd77d76d065b06bf8515652f4e3894edcf0e240563026eb36abe36c94fbd",
+    "size": 3413
+  },
+  {
+    "path": "actors/outfits/ninja_set_top/icon.png",
+    "sha256": "052ee77bc9eb8b221de346e4ef4811eeb0449d423949c53e21a76438fed47934",
+    "size": 5483
+  },
+  {
+    "path": "actors/outfits/nomad_set_bottom/icon.png",
+    "sha256": "d9f0d02f872f47869ef57941b5eea45bb1dba5185d9da223c077ff3472d9a917",
+    "size": 4242
+  },
+  {
+    "path": "actors/outfits/nomad_set_hat/icon.png",
+    "sha256": "3c27a57a1672b75bef2cfa5b8e3f3e547bb11f25de4b16a552f219f4aa598dcf",
+    "size": 3258
+  },
+  {
+    "path": "actors/outfits/nomad_set_shoes/icon.png",
+    "sha256": "767d9c7561f199083895efef127189704390abd5294b4ccf684881b2234f5ff8",
+    "size": 5602
+  },
+  {
+    "path": "actors/outfits/nomad_set_top/icon.png",
+    "sha256": "d4149e8fb3e0cdee0d80506f7d482f52a33392860f4f24e0157cc2c003e3b462",
+    "size": 5632
+  },
+  {
+    "path": "actors/outfits/sailor_set_bottom/icon.png",
+    "sha256": "587ae88e1d532dfd5c438821d94fc0a30d3a67dd4dc11b5d724c52362131afdf",
+    "size": 4046
+  },
+  {
+    "path": "actors/outfits/sailor_set_hat/icon.png",
+    "sha256": "1966d21ab7082d3bcb7739bd533cfde667676d833c26c62cb50870814b17f7c8",
+    "size": 3838
+  },
+  {
+    "path": "actors/outfits/sailor_set_shoes/icon.png",
+    "sha256": "1b90e5376ad1f77d9806e2d5079546100c95c250d0f3e00b86d69754e929c807",
+    "size": 2931
+  },
+  {
+    "path": "actors/outfits/sailor_set_top/icon.png",
+    "sha256": "aab4d02f2d2dd2981a3fcfdd21db99ab43cb855864bca4f22fb968cf096f1158",
+    "size": 6612
+  },
+  {
+    "path": "items/icon3d/set_mvm1s1yz_bottom.png",
+    "sha256": "b12efacce724eae420daa36188dff0f6a3638559220cf50847087dd82663a125",
+    "size": 4832
+  },
+  {
+    "path": "items/icon3d/set_mvm1s1yz_hat.png",
+    "sha256": "ecd4388910feff8e617040a5e5e3d41f001210df7e2c51849bce3f1ac8a786e8",
+    "size": 4978
+  },
+  {
+    "path": "items/icon3d/set_mvm1s1yz_shoes.png",
+    "sha256": "f515b05205b643f1a1c7e98ec235f947508f4c99e3e46f4a25619d26ea2d1313",
+    "size": 3605
+  },
+  {
+    "path": "items/icon3d/set_mvm1s1yz_top.png",
+    "sha256": "66320c15e46c7e276a1a9bf30d6b9d683ac2599a3c569719677f422897ad4262",
+    "size": 5464
+  },
+  {
+    "path": "items/icon3d/test_kit_bottom.png",
+    "sha256": "b2391d0cb5c0052a7360cc81deb56a74173a7c8c58848cd3adc0ed0b50f622a3",
+    "size": 2584
+  },
+  {
+    "path": "items/icon3d/test_kit_gloves.png",
+    "sha256": "804b850e33d89d7e464780b85952aef2115d77c8437188a092a0bc9696214535",
+    "size": 540
+  },
+  {
+    "path": "items/icon3d/test_kit_hat.png",
+    "sha256": "c046451e306edbe41c475299b30f3df3cbe5fb2d46f114adc90eac00032bee5e",
+    "size": 3320
+  },
+  {
+    "path": "items/icon3d/test_kit_shoes.png",
+    "sha256": "3c74a0d07608a22f7ad9057585e147840cf7840aa92b626ce68215d8ea46d532",
+    "size": 3738
+  },
+  {
+    "path": "items/icon3d/test_kit_top.png",
+    "sha256": "791103b266aca537fbb3e24104b9f251670b0fcdc0479480296d004855852a94",
+    "size": 2043
+  },
+  {
+    "path": "items/icon3d/wood_tome.png",
+    "sha256": "e90ed671ba384dcbaea36167481a9d4623cfcf94be8b7d9da3350fbbaa5b9566",
+    "size": 7229
+  },
+  {
+    "path": "items/icon3d/woven_straw_bottom.png",
+    "sha256": "4e56f6b22ae809570b8a6b83eec4a73a48ad2038672ef78425e0eab0307dcf3c",
+    "size": 4962
+  },
+  {
+    "path": "items/icon3d/woven_straw_hat.png",
+    "sha256": "3191e27422ea762c84b1cc73a3cce9fb99ea7bb8e659ee6e2cfc678943bd9a10",
+    "size": 4436
+  },
+  {
+    "path": "items/icon3d/woven_straw_shoes.png",
+    "sha256": "de69471afba2b88d1442a146ff6cb64b403b488fca29b84688e5713e6d366251",
+    "size": 3635
+  },
+  {
+    "path": "items/icon3d/woven_straw_top.png",
+    "sha256": "8f8df17a1dddaa07a8f7e0833120de2b23183177d8a5b86782ebdfd8b74be134",
+    "size": 5466
   }
 ]
