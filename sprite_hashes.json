@@ -28533,5 +28533,15 @@
     "path": "items/icon3d/titanium_set_hat.png",
     "sha256": "29b5180c151ff933dab5b0a65f0ec418735f9172bf2b8f1fb76ccbb79735d5b1",
     "size": 6924
+  },
+  {
+    "path": "items/icon3d/iron_set_top.png",
+    "sha256": "15d458bd93f4aa58adfb7843594556223676aefa03d24aa76eedb8a954d91d7f",
+    "size": 6239
+  },
+  {
+    "path": "items/icon3d/titanium_set_top.png",
+    "sha256": "dbbbab5c3ace7acbcd80b5adf425df8f1b3cabdaa744f254d0d0da31e45071cb",
+    "size": 6347
   }
 ]
