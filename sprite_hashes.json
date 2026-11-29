@@ -28543,5 +28543,10 @@
     "path": "items/icon3d/titanium_set_top.png",
     "sha256": "dbbbab5c3ace7acbcd80b5adf425df8f1b3cabdaa744f254d0d0da31e45071cb",
     "size": 6347
+  },
+  {
+    "path": "items/icon3d/adventurer_set_top.png",
+    "sha256": "f018bf4952a2e581add6f2e86f036de17c16a67f660a874dde21ff21ab64962c",
+    "size": 5250
   }
 ]
