@@ -28513,5 +28513,15 @@
     "path": "items/icon3d/titanium_set_shoes.png",
     "sha256": "e286f25d638e05a408fce9c4ba660bad239395b72ed43a259f1c9bb08ac5f466",
     "size": 4960
+  },
+  {
+    "path": "items/icon3d/adventurer_set_hat.png",
+    "sha256": "2133c9c4d4066126577ead247eb170d60c4d115bb1d933ba8afb2b367923f62c",
+    "size": 4863
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_hat.png",
+    "sha256": "a4bf9715c3ffba916634d011b68cdf142f32ead43409b7529edbcefc696c9f3b",
+    "size": 4529
   }
 ]
