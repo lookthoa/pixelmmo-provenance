@@ -28478,5 +28478,40 @@
     "path": "items/icon3d/woven_straw_top.png",
     "sha256": "8f8df17a1dddaa07a8f7e0833120de2b23183177d8a5b86782ebdfd8b74be134",
     "size": 5466
+  },
+  {
+    "path": "items/icon3d/hide_set_shoes.png",
+    "sha256": "1ac6b554d8cd76bf09dcb3d084a4d7605c7a3dcce5f14d34ab227ef6c6ab7c85",
+    "size": 4737
+  },
+  {
+    "path": "items/icon3d/iron_set_bottom.png",
+    "sha256": "798b38ccfce622bd626a1ad581df8f22db89ba37ffe27b8318ec22df5b038a4a",
+    "size": 6076
+  },
+  {
+    "path": "items/icon3d/iron_set_shoes.png",
+    "sha256": "591a781dfe9971edcd8b41f2197b67394f27e19b4cd555448c6dea15d847d66a",
+    "size": 3910
+  },
+  {
+    "path": "items/icon3d/leaf_set_shoes.png",
+    "sha256": "0dab50ca64bd1fa36b691610ffab56fdb35579a6fd81f2ca539a81c24143d118",
+    "size": 3545
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_shoes.png",
+    "sha256": "173351b51d3cb7d4886f474ba043ad9afd2077209f7887c8a52e4f19e1b6fcec",
+    "size": 3827
+  },
+  {
+    "path": "items/icon3d/titanium_set_bottom.png",
+    "sha256": "2c9060151389a901ddfa4a28ea172080d299388a75f5d3b54921aed20dbc0d69",
+    "size": 6494
+  },
+  {
+    "path": "items/icon3d/titanium_set_shoes.png",
+    "sha256": "e286f25d638e05a408fce9c4ba660bad239395b72ed43a259f1c9bb08ac5f466",
+    "size": 4960
   }
 ]
