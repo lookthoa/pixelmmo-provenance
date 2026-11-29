@@ -28523,5 +28523,15 @@
     "path": "items/icon3d/mage_cloth_set_hat.png",
     "sha256": "a4bf9715c3ffba916634d011b68cdf142f32ead43409b7529edbcefc696c9f3b",
     "size": 4529
+  },
+  {
+    "path": "items/icon3d/iron_set_hat.png",
+    "sha256": "5cf71eb7d3f4f0b50dcf50e166a78eda0ca01279896b6674602c50d48eaf4bec",
+    "size": 5576
+  },
+  {
+    "path": "items/icon3d/titanium_set_hat.png",
+    "sha256": "29b5180c151ff933dab5b0a65f0ec418735f9172bf2b8f1fb76ccbb79735d5b1",
+    "size": 6924
   }
 ]
