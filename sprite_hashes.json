@@ -28548,5 +28548,45 @@
     "path": "items/icon3d/adventurer_set_top.png",
     "sha256": "f018bf4952a2e581add6f2e86f036de17c16a67f660a874dde21ff21ab64962c",
     "size": 5250
+  },
+  {
+    "path": "items/icon3d/big_furnace.png",
+    "sha256": "782dd9ca95574f8b73742e8942229291d1e19ed7cfdb92b28d7f0aa946981266",
+    "size": 6489
+  },
+  {
+    "path": "items/icon3d/box_big.png",
+    "sha256": "b41af9c15ea7dcdb8ad97a6e490160bc9ec9a39cd0b9499781b89d64d218c72c",
+    "size": 4946
+  },
+  {
+    "path": "items/icon3d/box_small.png",
+    "sha256": "b9ec841d07df5ccd30018179308874f6a29ef879e16737d2c537f96e2add27a8",
+    "size": 7207
+  },
+  {
+    "path": "items/icon3d/crafting_table.png",
+    "sha256": "4a186025c3b9a7ad89cf22d36cf18742358542a694612f8f72494f563e41ba6f",
+    "size": 5598
+  },
+  {
+    "path": "items/icon3d/furnace.png",
+    "sha256": "6b30c004511848097a769dac375eb52bfeba7eb383531c07de983a1caf8f0ac2",
+    "size": 7008
+  },
+  {
+    "path": "items/icon3d/plant_fiber.png",
+    "sha256": "6993662a72b4b2043b0e0e08097e6209337ea8ddfd60ff171920f2dfc002c984",
+    "size": 5729
+  },
+  {
+    "path": "items/icon3d/starter_house_level_1.png",
+    "sha256": "71ec2e8e0aa7d7686ce507ce3f89ede06f05010cf0c50a972e90a89f5d601e4c",
+    "size": 7397
+  },
+  {
+    "path": "items/icon3d/territorial_cabinet.png",
+    "sha256": "6d49a33da27261464a31dc90533808fd16c582ea6c0d474ba3bc7e90ae387144",
+    "size": 6959
   }
 ]
