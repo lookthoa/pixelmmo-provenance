@@ -28588,5 +28588,45 @@
     "path": "items/icon3d/territorial_cabinet.png",
     "sha256": "6d49a33da27261464a31dc90533808fd16c582ea6c0d474ba3bc7e90ae387144",
     "size": 6959
+  },
+  {
+    "path": "ui/icons/map_compass.png",
+    "sha256": "3e3ddc5c7c2cb4b4d9056bb305035b7d56d102bb86562caa11375d066ac4a617",
+    "size": 8142
+  },
+  {
+    "path": "ui/icons/map_death.png",
+    "sha256": "fab1196fc28893b55a52695ae738ef66dc692f971f9fbf18093bd07abecdc726",
+    "size": 8609
+  },
+  {
+    "path": "ui/icons/map_grave.png",
+    "sha256": "bd8b9cc07eb529c21f0ee9f383e3ec04c7ddc58f607005b9203e37101e60b771",
+    "size": 6405
+  },
+  {
+    "path": "ui/icons/map_house.png",
+    "sha256": "828bebf6b97fcdf79fb3289411d678d43fd04c80faa58f07141920936f9e6c1a",
+    "size": 6446
+  },
+  {
+    "path": "ui/icons/map_player.png",
+    "sha256": "13e1527e2363dbc9098bebf6548f7b0a1ff1decd6284297f5cab1248336c6f5a",
+    "size": 7427
+  },
+  {
+    "path": "ui/icons/map_target.png",
+    "sha256": "3de9142d28493c540cf1a40e9a534c0f9f30800b081fb0687220e263c608e8bb",
+    "size": 5550
+  },
+  {
+    "path": "ui/icons/map_warp.png",
+    "sha256": "1fc7b025fb0b2ae7c4a4a40c5ffb1a77c9c3bdc0f000ed0cafe1d90acc19bb3d",
+    "size": 6758
+  },
+  {
+    "path": "ui/icons/map_you.png",
+    "sha256": "07745a5a6a0b1bd88c69f31a73c86ac510d18894adc91be945043258abaa9780",
+    "size": 5839
   }
 ]
