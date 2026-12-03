@@ -28628,5 +28628,690 @@
     "path": "ui/icons/map_you.png",
     "sha256": "07745a5a6a0b1bd88c69f31a73c86ac510d18894adc91be945043258abaa9780",
     "size": 5839
+  },
+  {
+    "path": "items/icon3d/adventurer_set_bottom.png",
+    "sha256": "6412ec8b503de8772758ee11ead47d42c66c4cd5e5f3ca0cf35482f8c55d4d44",
+    "size": 5704
+  },
+  {
+    "path": "items/icon3d/adventurer_set_hat.png",
+    "sha256": "73a00f1d4024e3c61e816aaa16ad00175ba660578e239160c94361ca1b0b428a",
+    "size": 4601
+  },
+  {
+    "path": "items/icon3d/adventurer_set_top.png",
+    "sha256": "47d8dd62cc9b1e8d7106e758badf8ebbbabb0d26cbcf55102d3c4edc61eb334e",
+    "size": 5177
+  },
+  {
+    "path": "items/icon3d/animal_hide.png",
+    "sha256": "76ef15640a86cdbac7b6323a59a33cb52e48462422176395ddc24917d7110b37",
+    "size": 3216
+  },
+  {
+    "path": "items/icon3d/axe_iron.png",
+    "sha256": "89b92639125e23e6f61b41ab46c696c9f7aa64c13a094456ff9473391f14b291",
+    "size": 4167
+  },
+  {
+    "path": "items/icon3d/axe_stone.png",
+    "sha256": "9e8442dec9ee244f49fa27aefa8bed23ee12bfbfcecbe6c04ed3743cfa339419",
+    "size": 4937
+  },
+  {
+    "path": "items/icon3d/base_bottom_f.png",
+    "sha256": "9bb9f60b8deeaa8477aa906e9078abcf7d0e612157898f09bd5c2769910f9309",
+    "size": 5447
+  },
+  {
+    "path": "items/icon3d/base_bottom_m.png",
+    "sha256": "2b849fa2d3535f933f8d6033acfaa0bc0ee0cee58f358406375da7c583ea5512",
+    "size": 5601
+  },
+  {
+    "path": "items/icon3d/base_top_f.png",
+    "sha256": "a6258af6fcd8258c021a907ce5eff014a756346557def3cc16dbd6ee3ee10786",
+    "size": 6325
+  },
+  {
+    "path": "items/icon3d/base_top_m.png",
+    "sha256": "41362b8f789d5dbeaf126c7c198f1c2c6590ac9a7ee3104340ce9f39dc1c3f3e",
+    "size": 5848
+  },
+  {
+    "path": "items/icon3d/berry_tree_seed.png",
+    "sha256": "eb9c35afbfe58ee8dd1f8a4eb2a1ca2e44b577a8aba1f1d8674978ab00ed52a4",
+    "size": 3852
+  },
+  {
+    "path": "items/icon3d/big_furnace.png",
+    "sha256": "345a5620ff1e7b8594f869db417bc4891f47e0ef31d7fa70ddfde0c8f56d32de",
+    "size": 6363
+  },
+  {
+    "path": "items/icon3d/bomb_ancient.png",
+    "sha256": "43fd2e87c32997261a9560880f2d6e525f0d9ff6320f92c96c2ce765d3d6a6d2",
+    "size": 5766
+  },
+  {
+    "path": "items/icon3d/box_big.png",
+    "sha256": "db15fdc00dcdb7bcae8aa994e0f226f00b5b924bc59cf99752e75b4924b4d1e4",
+    "size": 4944
+  },
+  {
+    "path": "items/icon3d/box_small.png",
+    "sha256": "a7915b29e5580603ad9bd4a604c4beac6c27d1bea387003451cb7867cd9cb15b",
+    "size": 7177
+  },
+  {
+    "path": "items/icon3d/campfire.png",
+    "sha256": "4b6f0be08465acc56c61594cf2126581cccff553ed57173be6efb385a22d4866",
+    "size": 4674
+  },
+  {
+    "path": "items/icon3d/charcoal.png",
+    "sha256": "49bedaf62d344c2f29b3de8accd57025e04be703e4bce2f453f1d5b13ff2a791",
+    "size": 4419
+  },
+  {
+    "path": "items/icon3d/coin.png",
+    "sha256": "68cf803505e512ecdc8a78fc8078690f40bd53d03cc9bbf0679814b265b47782",
+    "size": 5530
+  },
+  {
+    "path": "items/icon3d/cooked_fish.png",
+    "sha256": "c8aa9d6a9819eab8ca258e3482ff235dd7b8c565c847c9512a923accf3c48f83",
+    "size": 4838
+  },
+  {
+    "path": "items/icon3d/cooked_meat.png",
+    "sha256": "d7273e926a9e8b468f6382ed394b5622d68a291c3da7fabf737b995455e259d7",
+    "size": 4011
+  },
+  {
+    "path": "items/icon3d/copper_nugget.png",
+    "sha256": "2b3a5d9cdbf4f4fc72875d1fc1ff9482cb0d04ce114a034e9acd00e1330061f5",
+    "size": 5641
+  },
+  {
+    "path": "items/icon3d/corn_sheath.png",
+    "sha256": "f9bcf483153acac1f8d50039d9649c68cb1f06fbc8df38a210dac4157f840574",
+    "size": 5632
+  },
+  {
+    "path": "items/icon3d/crafting_table.png",
+    "sha256": "7cc042ea2d79d21438ad02618e308a72c8e63c2945056a9fd72bf8f245cd1262",
+    "size": 5349
+  },
+  {
+    "path": "items/icon3d/diamond.png",
+    "sha256": "7ab6b4e7c12c10d7d71333aeeea959688b6c883a1877d6a350e90d9e020e6624",
+    "size": 5613
+  },
+  {
+    "path": "items/icon3d/door_wood_slider.png",
+    "sha256": "e63a685ce70cf22d518a24ce53620867c3dfe2e4ef67a49f40122dd3c01dd238",
+    "size": 3631
+  },
+  {
+    "path": "items/icon3d/egg.png",
+    "sha256": "cb539db4e3761deadc5f288a3154441be0677ee49aa50c20ecd58984d4f874a8",
+    "size": 4859
+  },
+  {
+    "path": "items/icon3d/feather.png",
+    "sha256": "db576b174d72e00753e31e66fea4c13b8df54ce3cf8743c30b9014f67395ae92",
+    "size": 2283
+  },
+  {
+    "path": "items/icon3d/feed_trough.png",
+    "sha256": "c4b97f57c043254b882c1109524830990a1380160df14e437ab99dc7e09002ed",
+    "size": 3471
+  },
+  {
+    "path": "items/icon3d/fence.png",
+    "sha256": "b4a06d6d4a2f5f9feed2be272403ebd36a6a69e1d94a7259033d056cefbbb12b",
+    "size": 3199
+  },
+  {
+    "path": "items/icon3d/fish_angelfish.png",
+    "sha256": "eff643a166ef7becb8ad4e126eafa0d9984e47538cfb455424b30350bdd616ed",
+    "size": 3596
+  },
+  {
+    "path": "items/icon3d/fish_betta.png",
+    "sha256": "8ae95283d421fdc7215099b4c12144b8788089850d1b84c3e7948482bfc3d8fb",
+    "size": 5030
+  },
+  {
+    "path": "items/icon3d/fish_butterflyfish.png",
+    "sha256": "57320495cbd036e40b7bb7acf04647452a90e937ef013c421a321fce02d52128",
+    "size": 4489
+  },
+  {
+    "path": "items/icon3d/fish_catfish.png",
+    "sha256": "db8b7edeff85e298654a5a384de7fe7556a34f8510338b0031117f082cfaf263",
+    "size": 4321
+  },
+  {
+    "path": "items/icon3d/fish_clownfish.png",
+    "sha256": "997b2f98b5560d15b7442d2aa72b1e6856966ea55f0d03a43513a3198d787e2c",
+    "size": 6867
+  },
+  {
+    "path": "items/icon3d/fish_eel.png",
+    "sha256": "1613ab0b7106d60a30cafe1f77f4c6f585df0326608ceeaafab87a27809d2a23",
+    "size": 3544
+  },
+  {
+    "path": "items/icon3d/fish_flounder.png",
+    "sha256": "3742f992189330c7dcc26d695563b44e29bf5885039ebfe117da172e704915d0",
+    "size": 4421
+  },
+  {
+    "path": "items/icon3d/fish_flowerhorn.png",
+    "sha256": "83996610feb82656e0a2571c1e8a2c2a08fa8577d9d71392ff4ffb64e5d57ca6",
+    "size": 6444
+  },
+  {
+    "path": "items/icon3d/fish_goatfish.png",
+    "sha256": "fd2abbf4d43c0925ff8f240ef09905ddf37cab51306019a98bd70425ee54d0c9",
+    "size": 4911
+  },
+  {
+    "path": "items/icon3d/fish_goby.png",
+    "sha256": "e3461d9dd86ab3a7b01d0604f8279b1deea675e2f7ebfcd23d8558fb5b83d336",
+    "size": 6497
+  },
+  {
+    "path": "items/icon3d/fish_goldfish.png",
+    "sha256": "4fd95ca9712ba3115bc6946bcbcaaf3782be3526981b3d66f28fed1d0a40e9d0",
+    "size": 6013
+  },
+  {
+    "path": "items/icon3d/fish_gourami.png",
+    "sha256": "a92fa0240e9b53db8d9637f8a143192fe481c368f425d2b168c2fe9a93cc3e86",
+    "size": 4404
+  },
+  {
+    "path": "items/icon3d/fish_grouper.png",
+    "sha256": "331abba724b773ecc0e1cdc6be478e8cfb23d53789adf98ee6a60bd91386c674",
+    "size": 6627
+  },
+  {
+    "path": "items/icon3d/fish_guppy.png",
+    "sha256": "3455a2503fb086383dafa53241e6705d38dfb6b34a9d77b2c92f217076bd1c33",
+    "size": 5417
+  },
+  {
+    "path": "items/icon3d/fish_halfbeak.png",
+    "sha256": "237e521aff37e3a436587f20a85ed6679a3014a3f28813402ebbd96b39ad8bda",
+    "size": 4459
+  },
+  {
+    "path": "items/icon3d/fish_harlequin_rasbora.png",
+    "sha256": "c9f1e768235f70abbf36baa06f13437017762c48b5897e7258d2dd19eaeffd82",
+    "size": 2611
+  },
+  {
+    "path": "items/icon3d/fish_lionfish.png",
+    "sha256": "bc60ec1a486910a89109c8c395ef865e14de3be52cc74c42499bd37430da03c7",
+    "size": 6863
+  },
+  {
+    "path": "items/icon3d/fish_mudskipper.png",
+    "sha256": "9a5aeaad98a4aa8438365262a397c7f233c2dd9a29c2e8d6830c41429862766c",
+    "size": 5670
+  },
+  {
+    "path": "items/icon3d/fish_parrotfish.png",
+    "sha256": "8c8f1b83a1c1d9a769ebd8f37d71d00aa4b6b3a970e8999d16f3c96abf8b81ca",
+    "size": 6293
+  },
+  {
+    "path": "items/icon3d/fish_puffer.png",
+    "sha256": "48795c7986f736a213c5cd1493972e8b7486e9d0628537758b9f7d0b2d5f5871",
+    "size": 7469
+  },
+  {
+    "path": "items/icon3d/fish_sardine.png",
+    "sha256": "ad0d2b75f6281f677ae2b4a98678075388ecbe4522699b03e98379724bd6e4ba",
+    "size": 4977
+  },
+  {
+    "path": "items/icon3d/fish_short_mackerel.png",
+    "sha256": "755ddbdb4cf6e76c7e64ad1fa4460f7fc946cc7efddf3cdac6bcd36eedf693e0",
+    "size": 5052
+  },
+  {
+    "path": "items/icon3d/fish_silver_barb.png",
+    "sha256": "21e607c7dd1a14b51021a3e213754bca5181b5230618273fcac29af2d0d30db1",
+    "size": 4621
+  },
+  {
+    "path": "items/icon3d/fish_snakehead.png",
+    "sha256": "806e95da2e49bc9d047e9fdb56b4af4feaa818efcd6f097ebd6ac59a706adf84",
+    "size": 5067
+  },
+  {
+    "path": "items/icon3d/fish_stingray.png",
+    "sha256": "fcca0d5024a21ac1f671b39bbd95babfe18300b662994802e0bc76979617bcdf",
+    "size": 3975
+  },
+  {
+    "path": "items/icon3d/fish_tiger_barb.png",
+    "sha256": "adc3766ec765d85d406de25d69fdb2c0487050f2d5d8dcc9263a9262775a815b",
+    "size": 5323
+  },
+  {
+    "path": "items/icon3d/fish_tilapia.png",
+    "sha256": "4ec2f8507f6ee2ce48ddbc0a4db900f090c03a9d72b9262bc94a0f1fbb20428e",
+    "size": 6262
+  },
+  {
+    "path": "items/icon3d/fish_trout.png",
+    "sha256": "1657266230c684c33d43f81b6c15f5b08bde4527e022f19538528db17c8cf4c6",
+    "size": 5281
+  },
+  {
+    "path": "items/icon3d/fish_yellow_tang.png",
+    "sha256": "0050f0a433ba4784d59c141f2ae8561c46bacded538e82e9715c9a5bdf5598dc",
+    "size": 4596
+  },
+  {
+    "path": "items/icon3d/fish_zebra_danio.png",
+    "sha256": "8ca022af66d8629a742bce30ae811564b3e673426df87feef3784eaad70dd9a9",
+    "size": 5439
+  },
+  {
+    "path": "items/icon3d/fishing_rod.png",
+    "sha256": "8340490ecfad82e3c862298e6c6c350bd5527eacc4d065c47a7e9bd6f45f8392",
+    "size": 3446
+  },
+  {
+    "path": "items/icon3d/furnace.png",
+    "sha256": "06688dc730128b70a817f7931fc63766a2a3b88c20e696b2cef2cff312dc306f",
+    "size": 6849
+  },
+  {
+    "path": "items/icon3d/gold_ingot.png",
+    "sha256": "6705fd7d76eb69354585af8080220fe3279b86f9b43a627eee5a39b1dc888c6f",
+    "size": 3876
+  },
+  {
+    "path": "items/icon3d/gold_nugget.png",
+    "sha256": "883534d67a2f33022bb7e0e06f0acbed1f49a0c5f0fe56f191050aeb3316ec58",
+    "size": 5310
+  },
+  {
+    "path": "items/icon3d/gunpowder.png",
+    "sha256": "0e6954cac55c745515ed73311655a05ce459473ebf5519a13e69ad2875b43c5a",
+    "size": 7540
+  },
+  {
+    "path": "items/icon3d/hammer_wood.png",
+    "sha256": "e72a571aab5ff18f6c265500e9c6844b316a776b12b0a49df9500ca06ddd37d7",
+    "size": 5404
+  },
+  {
+    "path": "items/icon3d/hedge_fence.png",
+    "sha256": "26ac94a32f972ca281a9f8bb79fae146abd58495dcd4b2f6fb4938d7065fc43c",
+    "size": 4744
+  },
+  {
+    "path": "items/icon3d/hedge_fence_gate.png",
+    "sha256": "807349f1ee72b8eee425fcf437f8d0b44052699e399f0b275c07c7558062acec",
+    "size": 4399
+  },
+  {
+    "path": "items/icon3d/hide_set_bottom.png",
+    "sha256": "e2c98b1cf1f822b3336d45e8f766de65127d59b540cafce2d9d315c8fc20c3d0",
+    "size": 6638
+  },
+  {
+    "path": "items/icon3d/hide_set_hat.png",
+    "sha256": "63a7712e06a053b7b852d8fe3d1c0f0edd25cd3c955a48a081e769d73a733d58",
+    "size": 4583
+  },
+  {
+    "path": "items/icon3d/hide_set_shoes.png",
+    "sha256": "1f75054e672e9e6976041d98907faee65384c188cc76204aed1bd53f066705e2",
+    "size": 4650
+  },
+  {
+    "path": "items/icon3d/hide_set_top.png",
+    "sha256": "f0d39167627a4012748c7514b10da9d503a6aa61df531040da8443593cbb343a",
+    "size": 5886
+  },
+  {
+    "path": "items/icon3d/hoe.png",
+    "sha256": "10f03896c871d76b4374ed0431ab7e9579f334223b72bc63b3b4b130558f9c41",
+    "size": 4278
+  },
+  {
+    "path": "items/icon3d/hp_potion.png",
+    "sha256": "a0fef6aa0a7e2c72fe89137ac41c0f39845d5301a4d2f599522667f865f29e30",
+    "size": 5273
+  },
+  {
+    "path": "items/icon3d/hp_potion_m.png",
+    "sha256": "4cb999affc38bb62d0f96367206bc074969e94f064c201426daee1329bf20932",
+    "size": 5237
+  },
+  {
+    "path": "items/icon3d/hp_potion_s.png",
+    "sha256": "bed1c4f804974d0aa85163938e2c6c1f134d16b28e620cf0d8d68914ff856030",
+    "size": 4042
+  },
+  {
+    "path": "items/icon3d/hp_potion_xl.png",
+    "sha256": "80d17c34187a8f7c53ec25b297ccd5c15af428748c2e18c5ad4902be4bff397b",
+    "size": 4469
+  },
+  {
+    "path": "items/icon3d/iron_ingot.png",
+    "sha256": "ea7ccb7d9b25c14d148853a88a9404c84d5f49c1a4b7a098189fc2b288ddc491",
+    "size": 3518
+  },
+  {
+    "path": "items/icon3d/iron_nugget.png",
+    "sha256": "b378d15d33ca019aae1d13ea7818fb2cb1a136b8623b99c1c6dd124be453a01c",
+    "size": 5648
+  },
+  {
+    "path": "items/icon3d/iron_pickaxe.png",
+    "sha256": "acf65fd9c995866b45931143b69ad09a2d2311b03e4587b32b11752d64d1d83a",
+    "size": 4598
+  },
+  {
+    "path": "items/icon3d/iron_set_bottom.png",
+    "sha256": "25d1fad32c997f2d32d83c12fe53efbca4941018392244c7bf84d314b7519459",
+    "size": 6966
+  },
+  {
+    "path": "items/icon3d/iron_set_hat.png",
+    "sha256": "5504d1412ae23515b810e35d4afe63db0e90fe93426df4e637011284c4dfae0b",
+    "size": 5462
+  },
+  {
+    "path": "items/icon3d/iron_set_shoes.png",
+    "sha256": "c40f0dbe5017f303d312bbd344d3a739a388a2f088adde9e368ec8cd3dbdb077",
+    "size": 3778
+  },
+  {
+    "path": "items/icon3d/iron_set_top.png",
+    "sha256": "4f843cfe3d051382486fdfd4a90a04331edb8da726f411ae89d31fc6e4e9d7eb",
+    "size": 6219
+  },
+  {
+    "path": "items/icon3d/leaf.png",
+    "sha256": "1318c03b49c84e85c70593bf6bbe12604ce54dce34580e71502cb50f7587434e",
+    "size": 2706
+  },
+  {
+    "path": "items/icon3d/leaf_set_bottom.png",
+    "sha256": "38e9b895f770a43949a6b507456a47821a94e17d4a14e527b0d19aa2f4ae8de4",
+    "size": 8313
+  },
+  {
+    "path": "items/icon3d/leaf_set_hat.png",
+    "sha256": "59220eb2fe31916530d999b6cf000a53600089b2a5cc95708de5ab4a0a9a28cc",
+    "size": 5389
+  },
+  {
+    "path": "items/icon3d/leaf_set_shoes.png",
+    "sha256": "3fe5eeb450534012a894ed5dabcfc2cb1c445fc8a92f850de41f0e93608cf6a3",
+    "size": 3439
+  },
+  {
+    "path": "items/icon3d/leaf_set_top.png",
+    "sha256": "3cde42ec8a7d846761f90ee7c33324b4d05ff3703d1f2da6da11e9a72eab201f",
+    "size": 7827
+  },
+  {
+    "path": "items/icon3d/live_chicken.png",
+    "sha256": "8ceab59a9660154f6f8b28d4f13988fae9be582e099d0459a0c2367db5b7d7e3",
+    "size": 5609
+  },
+  {
+    "path": "items/icon3d/live_cow.png",
+    "sha256": "2213f1643e60c68e109a3b48be78fdb3532e2c4bc9185659b01a469fbc565270",
+    "size": 7450
+  },
+  {
+    "path": "items/icon3d/live_pig.png",
+    "sha256": "609ef9a88158ea8b1ab015c3ea8c22be28ebbf7d285e2f5fd0596f161a761110",
+    "size": 6139
+  },
+  {
+    "path": "items/icon3d/live_sheep.png",
+    "sha256": "9c0da9ef7d83070d65d1dc839023bfffb5223fb8162b09d20be1123738e2ad4c",
+    "size": 6879
+  },
+  {
+    "path": "items/icon3d/logs.png",
+    "sha256": "98151de1d0cda397e92662ad0badbce7d10c32216701cf6c6f9a893ba1cb38e9",
+    "size": 6359
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_bottom.png",
+    "sha256": "eb90024fd37a50df76d8ae8478b98a4e26a0aee3fa7c51d7c6970f82725f0b6f",
+    "size": 6045
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_hat.png",
+    "sha256": "74c964b89428514282c57a8882b59736e4e9c5a11e44df2242d84fb4d45084e6",
+    "size": 4166
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_shoes.png",
+    "sha256": "2bab4c7a5993b8445b03d9ec3148b65db01826537f4444a7ec48c63c819feae0",
+    "size": 3728
+  },
+  {
+    "path": "items/icon3d/mage_cloth_set_top.png",
+    "sha256": "2b95de5113ac3b2ea19ab091e0f4da68a969657e71354f0c9d7b5482777923e0",
+    "size": 6468
+  },
+  {
+    "path": "items/icon3d/maize_seed.png",
+    "sha256": "690afdcfe1b5e9e2d4d5832a63c99466a19e506d103b2f849995db92035d67f7",
+    "size": 7357
+  },
+  {
+    "path": "items/icon3d/milk.png",
+    "sha256": "2585cd57525e2370bf2ac98b29f6b71f4b89cd8d428964d19fca69f65ec19be1",
+    "size": 4567
+  },
+  {
+    "path": "items/icon3d/mp_potion.png",
+    "sha256": "a7ae471c0c659328bd9d8acd6b4e5023beb527d4b5ef0877c4c8ec8fee92a011",
+    "size": 5298
+  },
+  {
+    "path": "items/icon3d/mp_potion_m.png",
+    "sha256": "35bc7a859a1f0989775b688a41eb45bcac6881ecc3b5ddbdbe86604f25a1dfc1",
+    "size": 5278
+  },
+  {
+    "path": "items/icon3d/mp_potion_s.png",
+    "sha256": "eaf2ade60679da7d4ca75f03c36ecada64789520b6738da0fb9ebb8e21c9a1ed",
+    "size": 4099
+  },
+  {
+    "path": "items/icon3d/mp_potion_xl.png",
+    "sha256": "d2cc4f0d486881e3ac8628f3f96682bf0c6e4f4105e1455562841d058b033ae6",
+    "size": 4489
+  },
+  {
+    "path": "items/icon3d/plank.png",
+    "sha256": "ac4e26ed113d3130fc06e161493ce06bba3ea858269424959b9faf1da66169e7",
+    "size": 2908
+  },
+  {
+    "path": "items/icon3d/plant_fiber.png",
+    "sha256": "65dc31cb1f34836c3bc5715dacc88cb57f19b91b1634f35ce365b7d0ac9f9443",
+    "size": 5559
+  },
+  {
+    "path": "items/icon3d/poisonous_plant.png",
+    "sha256": "8db8ec10f0e8f219052fee274f992ab15c3d02c81a122c336aa561da1b147636",
+    "size": 5438
+  },
+  {
+    "path": "items/icon3d/pumpkin_fruit.png",
+    "sha256": "b344e0f2c0f3a054e04730c24d620c695f3ad879944dd86d37deda45ea6853fc",
+    "size": 3841
+  },
+  {
+    "path": "items/icon3d/pumpkin_tree_seed.png",
+    "sha256": "4ddf127eb9cf0a6af35f0f3e61d2ea252bff203d524477e5414637b81d7168b6",
+    "size": 2457
+  },
+  {
+    "path": "items/icon3d/raw_meat.png",
+    "sha256": "417277a9cad006fc2b2d8c6ae6a6ce9616b4b3826f007773fa71cc26a4be2044",
+    "size": 4268
+  },
+  {
+    "path": "items/icon3d/rope.png",
+    "sha256": "6cac20bc5f190bb5a7d5bf0c0502f37e5a84e89d96edac975c8088ae5521bd71",
+    "size": 4463
+  },
+  {
+    "path": "items/icon3d/silver_ingot.png",
+    "sha256": "674ee72c336810b8fdf2cd4726d54ee665dc93c49af1f16123ea3feb288f6516",
+    "size": 3760
+  },
+  {
+    "path": "items/icon3d/silver_nugget.png",
+    "sha256": "2a3a732d9c9a0f6e3ddea08143f5c4fae7287ad6f59e6b30261fa256c7bb540d",
+    "size": 5238
+  },
+  {
+    "path": "items/icon3d/starter_house_level_1.png",
+    "sha256": "8a515ed872b13a665dab8ae4e9ca5231f5fe2566f0187ec34eee1173ffc780fb",
+    "size": 7166
+  },
+  {
+    "path": "items/icon3d/stone.png",
+    "sha256": "94bf6e19baddcf9cbd77b5af90a8002f26611f447ed1f786eebdc673530f3987",
+    "size": 4537
+  },
+  {
+    "path": "items/icon3d/stone_fence.png",
+    "sha256": "7b21e2941d14c71e7e1391cc7ca1df60feacf609130f9e8447aababc7aad76dd",
+    "size": 4324
+  },
+  {
+    "path": "items/icon3d/stone_fence_gate.png",
+    "sha256": "94db76df7666bd4eedc8a59b0a2a392dc1aa3c47f2048ceb7fea131576627627",
+    "size": 4529
+  },
+  {
+    "path": "items/icon3d/stone_pickaxe.png",
+    "sha256": "5957f4a6aa1ac700d372d2830ff1e40e0ce02d03c69d913e640dfd067c5a1e63",
+    "size": 5445
+  },
+  {
+    "path": "items/icon3d/sulfur.png",
+    "sha256": "5dcee30b0e659927f19ae32d6499cb8f5df298632571e6c3596cd73b90eeba3e",
+    "size": 5344
+  },
+  {
+    "path": "items/icon3d/sulfur_nugget.png",
+    "sha256": "5da358eed3db356b8cfc68875ab495010a218e41ddfef961cf7daedca8c04d11",
+    "size": 5891
+  },
+  {
+    "path": "items/icon3d/territorial_cabinet.png",
+    "sha256": "dfb5cdb03b3a197dbab3af8c4c4fe0c4fe96a53d70a017b8af4daf1b4d7bf880",
+    "size": 6645
+  },
+  {
+    "path": "items/icon3d/titanium_ingot.png",
+    "sha256": "698efeeb2dcab16e147f2f16f74722a0ae52af44c8827d0a0dc74a7b271b5a5f",
+    "size": 3969
+  },
+  {
+    "path": "items/icon3d/titanium_nugget.png",
+    "sha256": "4dfaa022a8206b4708b59f1d2e4d711774fa0ec689eb1bae3b3bdc1d903ce305",
+    "size": 5654
+  },
+  {
+    "path": "items/icon3d/titanium_set_bottom.png",
+    "sha256": "0293fa6922cb089ea52eb1d367775efc216e3ee8803f56a3d10d6598414c4f05",
+    "size": 6177
+  },
+  {
+    "path": "items/icon3d/titanium_set_hat.png",
+    "sha256": "ec12599b579d47a9cd18b054038b89bb0597d6ce2d7a04eb47e6103cc7ba6f6b",
+    "size": 6755
+  },
+  {
+    "path": "items/icon3d/titanium_set_shoes.png",
+    "sha256": "93b98caf47c0107486b2d1385280547da989ac10637cfcc13eb4b9d22cd1a736",
+    "size": 4895
+  },
+  {
+    "path": "items/icon3d/titanium_set_top.png",
+    "sha256": "0adea2e146e90fd7100c7a39cbfc7f0250020be1438acd8471660b3cc9459fa5",
+    "size": 6357
+  },
+  {
+    "path": "items/icon3d/wild_berries.png",
+    "sha256": "29508b57e37bf117ec2afd5c7d8e35b972f223e5075bccd9f84bfbca64266bcb",
+    "size": 5660
+  },
+  {
+    "path": "items/icon3d/wild_berry.png",
+    "sha256": "551609f9f390c64a16e95571f5ea64f6e7e3ab1ab4542c3349239d6406c69bed",
+    "size": 6626
+  },
+  {
+    "path": "items/icon3d/wood_bow.png",
+    "sha256": "0d61f0763d4149bf99e956514730be8a7457e85766c80dfbbe5c18b723161595",
+    "size": 4431
+  },
+  {
+    "path": "items/icon3d/wood_daggers.png",
+    "sha256": "484fb54ce967e609447b2522baa8c8d8c08cf9168065205f187be869ce5da6e1",
+    "size": 4388
+  },
+  {
+    "path": "items/icon3d/wood_staff.png",
+    "sha256": "51eb11f45fd66750f6e8a35fc9948aece059c3df7bcac4c0ec50522cbf97933c",
+    "size": 3177
+  },
+  {
+    "path": "items/icon3d/wood_sword.png",
+    "sha256": "d29c33dc7871c2fec92c5fdc39e70989764ddcdecebd6cfdecbcb35a6f231d3b",
+    "size": 4501
+  },
+  {
+    "path": "items/icon3d/wood_tome.png",
+    "sha256": "f37e4852254ba51e65ccefad8722463b71cac6228e4b997b64290f42dbaf4386",
+    "size": 5481
+  },
+  {
+    "path": "items/icon3d/wooden_chair.png",
+    "sha256": "29aa4e75022c304ec493447846838c443153d8345289b9becec01aff9b8268bd",
+    "size": 4291
+  },
+  {
+    "path": "items/icon3d/wooden_fence.png",
+    "sha256": "b4a06d6d4a2f5f9feed2be272403ebd36a6a69e1d94a7259033d056cefbbb12b",
+    "size": 3199
+  },
+  {
+    "path": "items/icon3d/wooden_fence_gate.png",
+    "sha256": "9270f4e1c084014ce3ba0ea531fea49f7ebbe57b814cee3d55d1ea9f50952bc9",
+    "size": 4366
+  },
+  {
+    "path": "items/icon3d/wool.png",
+    "sha256": "ae2d17dbfc0092d216f2aac8f0157243af5973c134789623b7e3fbfe9660a795",
+    "size": 7341
   }
 ]
