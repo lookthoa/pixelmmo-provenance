@@ -29313,5 +29313,35 @@
     "path": "items/icon3d/wool.png",
     "sha256": "ae2d17dbfc0092d216f2aac8f0157243af5973c134789623b7e3fbfe9660a795",
     "size": 7341
+  },
+  {
+    "path": "items/icon3d/hedge_fence.png",
+    "sha256": "fcc1d0034d55904cf4060c3ef0eaeaef1a063faa19d1cbeea102351a6181418f",
+    "size": 4546
+  },
+  {
+    "path": "items/icon3d/hedge_fence_gate.png",
+    "sha256": "b5d7fc96e8db6fa6b23d1ab859cc851b911293677610652c451dd505f36bd634",
+    "size": 5084
+  },
+  {
+    "path": "items/icon3d/stone_fence.png",
+    "sha256": "d80ba37e07c7b6771a5df5e7c7ee8d2159d690324e20f792326e52a2de487649",
+    "size": 4627
+  },
+  {
+    "path": "items/icon3d/stone_fence_gate.png",
+    "sha256": "b5cdad8be45a8b247e5d5f24557802c029e4e3de596ca70e9448fc5789947522",
+    "size": 5245
+  },
+  {
+    "path": "items/icon3d/wooden_fence.png",
+    "sha256": "943d0c623da1da28d915d1751f82115ac7bd87d6cbb287cb6dcb84c74d59fdce",
+    "size": 4340
+  },
+  {
+    "path": "items/icon3d/wooden_fence_gate.png",
+    "sha256": "567b7b52316fa6076db96835fe86cd8010129dcbe5a5bea53f13a9ed6b6a98ac",
+    "size": 4874
   }
 ]
