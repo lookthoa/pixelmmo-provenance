@@ -29353,5 +29353,55 @@
     "path": "ui/icons/pickup.png",
     "sha256": "b3901a27f40f75c7fdeed902d02b7ba8766505cc52a70e08f7d0c6836bbffd9f",
     "size": 6934
+  },
+  {
+    "path": "items/icon3d/berry_tree_seed.png",
+    "sha256": "7c99a3707eb811bf185e2e3de2cc91ae73917761fd5d1476ae1a3a0cb6eb8d6e",
+    "size": 6438
+  },
+  {
+    "path": "items/icon3d/hoe.png",
+    "sha256": "99780765870d9db603229099b8ea18d4374b1171e59911750e8c5195bb7d8431",
+    "size": 4477
+  },
+  {
+    "path": "items/icon3d/logs.png",
+    "sha256": "6d1a2913a8dbef90d4757a3bb7fa8eeb6686ca17852483c61b2d230863e971b7",
+    "size": 6355
+  },
+  {
+    "path": "items/icon3d/maize_seed.png",
+    "sha256": "13639d13f28be27771af3bcaa040067bf35c6cd315b134180270d9dbcdfdef4f",
+    "size": 7307
+  },
+  {
+    "path": "items/icon3d/poisonous_plant.png",
+    "sha256": "97b7e8117e886fea55ccb08780b05c66ef63ed567b9b0ca2c4c5c569df63d823",
+    "size": 7745
+  },
+  {
+    "path": "items/icon3d/pumpkin_tree_seed.png",
+    "sha256": "2a7c900a9592c9e2d02113c19cc94882647cf47947e099074ba6e950f2bce79c",
+    "size": 6759
+  },
+  {
+    "path": "ui/icons/guide_finger.png",
+    "sha256": "a0324bc23bb1edfdc4a21cce7a49851bc5dcf2c269b6d29312201378483a06d4",
+    "size": 4476
+  },
+  {
+    "path": "ui/icons/joystick_base.png",
+    "sha256": "7128d4ec9f480a37161307ad1fb20439ef86709d32de812e5eff22f48ea59bbd",
+    "size": 22288
+  },
+  {
+    "path": "ui/icons/pickup.png",
+    "sha256": "53d2d698b8a9924b86f5c8b3d14cd92c526a616b0961b530ec0f989f13b72c44",
+    "size": 6333
+  },
+  {
+    "path": "uploaded/special_items/harvest_sickle.png",
+    "sha256": "427dd7b9600ba4cd391ca82821a8f7aa142a09015ed3343187f45654d4c8d3e4",
+    "size": 5520
   }
 ]
