@@ -29343,5 +29343,15 @@
     "path": "items/icon3d/wooden_fence_gate.png",
     "sha256": "567b7b52316fa6076db96835fe86cd8010129dcbe5a5bea53f13a9ed6b6a98ac",
     "size": 4874
+  },
+  {
+    "path": "ui/icons/open.png",
+    "sha256": "5583a24eadbc65e2cbe942b0e1a02382d3b90c7d13a237a41cd0bc3f81311315",
+    "size": 8280
+  },
+  {
+    "path": "ui/icons/pickup.png",
+    "sha256": "b3901a27f40f75c7fdeed902d02b7ba8766505cc52a70e08f7d0c6836bbffd9f",
+    "size": 6934
   }
 ]
