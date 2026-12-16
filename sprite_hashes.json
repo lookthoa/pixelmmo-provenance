@@ -29403,5 +29403,10 @@
     "path": "uploaded/special_items/harvest_sickle.png",
     "sha256": "427dd7b9600ba4cd391ca82821a8f7aa142a09015ed3343187f45654d4c8d3e4",
     "size": 5520
+  },
+  {
+    "path": "items/icon3d/blueprint_ticket.png",
+    "sha256": "f25c9b53f8206ab92070d3c70d9245875ec4b7fcdf63f4bdeb192b46a87c6e77",
+    "size": 5123
   }
 ]
