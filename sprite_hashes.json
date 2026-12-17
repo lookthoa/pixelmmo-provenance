@@ -29408,5 +29408,405 @@
     "path": "items/icon3d/blueprint_ticket.png",
     "sha256": "f25c9b53f8206ab92070d3c70d9245875ec4b7fcdf63f4bdeb192b46a87c6e77",
     "size": 5123
+  },
+  {
+    "path": "ui/chrome/bar_exp.png",
+    "sha256": "dafda16e314c8adb1e70858ecfff7432841631bdff79e74babdd1cc7b9efc8f9",
+    "size": 4073
+  },
+  {
+    "path": "ui/chrome/bar_fill_exp.png",
+    "sha256": "48b9df2d08da16473526076f2c2fa98c87aa77b7fa32bfc6d16c4cb6a9be5dac",
+    "size": 634
+  },
+  {
+    "path": "ui/chrome/bar_fill_hp.png",
+    "sha256": "0c327ade04a1d0ee33da525e5d2f3ae0732c96c3493fb9a5b9841622620f6e59",
+    "size": 650
+  },
+  {
+    "path": "ui/chrome/bar_fill_mp.png",
+    "sha256": "db32c86debd18d43a4912e76b529021e429aaab4601deff79321ed7968f7a886",
+    "size": 638
+  },
+  {
+    "path": "ui/chrome/bar_fill_sp.png",
+    "sha256": "4263fb53f1efe400bf45514ce51b7972bf4ac1991be9abdf4ad28dd4a3b01548",
+    "size": 647
+  },
+  {
+    "path": "ui/chrome/bar_hp.png",
+    "sha256": "29d9950771fd40969389e8f309bccf36a33f2b8ef79e113448d5a76289da5a78",
+    "size": 3778
+  },
+  {
+    "path": "ui/chrome/bar_mp.png",
+    "sha256": "2154afa3b6afb23a7be0c038c09fa02a49b8d699f3821aa5e690d8a5910b83be",
+    "size": 3474
+  },
+  {
+    "path": "ui/chrome/bar_sp.png",
+    "sha256": "fb4378984d866412258872490803f053e778dc17f1bdedefb873f953a63d63f5",
+    "size": 3736
+  },
+  {
+    "path": "ui/chrome/bar_track.png",
+    "sha256": "7755e949c2a5338a01217c39daacb884d2c9046287fecddb405feb4bc83297de",
+    "size": 1321
+  },
+  {
+    "path": "ui/chrome/brass_corner.png",
+    "sha256": "64b138f67400167feeafcfe5a1e2e5d14364407d3f34067b09799ea3a826db1c",
+    "size": 9849
+  },
+  {
+    "path": "ui/chrome/btn_blue_hover.png",
+    "sha256": "f06c982d0b6049c6fe6a04e1cccc80e424777f41e368d61e51ec7f7ea1bdf73e",
+    "size": 1676
+  },
+  {
+    "path": "ui/chrome/btn_blue_normal.png",
+    "sha256": "7261583ed8530ab9f2c07314bf0853d496dec9d3a7855657e2c1571e304a5d98",
+    "size": 1703
+  },
+  {
+    "path": "ui/chrome/btn_blue_pressed.png",
+    "sha256": "a65b21d2d7c1c80bfa1ac351aee2100fb3f952ff5c98feda4874e4c4de07826b",
+    "size": 1598
+  },
+  {
+    "path": "ui/chrome/btn_disabled.png",
+    "sha256": "988d57d86fd170dd50f23e1b885341c17f4b94dd85236fb577690cbb8878bd8e",
+    "size": 3112
+  },
+  {
+    "path": "ui/chrome/btn_gold_hover.png",
+    "sha256": "5faa2cd4cc794da74a10ce1a6bf2affa3c604a08b5f0576cf2247d93865c376a",
+    "size": 1693
+  },
+  {
+    "path": "ui/chrome/btn_gold_normal.png",
+    "sha256": "8d8ee8a06efb6619275787dc82312e6b95d9e78e98ec6721c013c465cd4eb8f7",
+    "size": 1684
+  },
+  {
+    "path": "ui/chrome/btn_gold_pressed.png",
+    "sha256": "4977156ddcab036124fa87b530371258b74a3d33f209cf16eb671e9c83bb6c25",
+    "size": 1618
+  },
+  {
+    "path": "ui/chrome/btn_green_hover.png",
+    "sha256": "63e2e570295d7738e9067c6612f9e1265877b13e887d2078c5f3c5a1c062dfb6",
+    "size": 1677
+  },
+  {
+    "path": "ui/chrome/btn_green_normal.png",
+    "sha256": "43e56a61462050a30bf25dc3427e7ad18c44433d69296d67706737f31ca7b993",
+    "size": 1682
+  },
+  {
+    "path": "ui/chrome/btn_green_pressed.png",
+    "sha256": "b84fd538b36fb4a59d0ec7eb157d2f407917b5b48bbe7ee2b9bb8a62731bcab9",
+    "size": 1609
+  },
+  {
+    "path": "ui/chrome/btn_red_hover.png",
+    "sha256": "0859f76c5ae741a70f865ea19b3195147b315b2e20ef282c2327d2ef8e1bc86a",
+    "size": 1656
+  },
+  {
+    "path": "ui/chrome/btn_red_normal.png",
+    "sha256": "c1537447693a4f802218a0d316624cf1b2da3b824adf73d9910165a241374242",
+    "size": 1682
+  },
+  {
+    "path": "ui/chrome/btn_red_pressed.png",
+    "sha256": "32e53733b0111256d02742e8df0b3cde8a30dee98ad67af83d3335e5033db06e",
+    "size": 1603
+  },
+  {
+    "path": "ui/chrome/btn_stone_hover.png",
+    "sha256": "ec1e5ff89dedf2583e0f0df2d1c9fd71c6a91823015ee4770140d83de879992f",
+    "size": 1705
+  },
+  {
+    "path": "ui/chrome/btn_stone_normal.png",
+    "sha256": "6c4b9ae9c5442a831472b730d96b75af3beccf8ba80c4e37fc9bf5e1bdb969a9",
+    "size": 1730
+  },
+  {
+    "path": "ui/chrome/btn_stone_pressed.png",
+    "sha256": "7742c730a92085c91dcea06fedfaf0e855772e4f03453fb290fff52ecab76d3d",
+    "size": 1705
+  },
+  {
+    "path": "ui/chrome/btn_wood_hover.png",
+    "sha256": "216edcb0dcea67b81c6b15c07aa87a141773b028116452e84a0e146fd458dbec",
+    "size": 1718
+  },
+  {
+    "path": "ui/chrome/btn_wood_normal.png",
+    "sha256": "fc0d646fcbc2f47ad02e2082e6b9956c0f5d68f49e489c5b7480b917bbb625cf",
+    "size": 1743
+  },
+  {
+    "path": "ui/chrome/btn_wood_pressed.png",
+    "sha256": "2d9c560d7e8f617f3b13584ac62f86a8cc78fb4d343ae4314981a5b8d91d2b47",
+    "size": 1549
+  },
+  {
+    "path": "ui/chrome/check_off.png",
+    "sha256": "fb99ffde4a923623a13f6ec7600f40b91394fbbd7da4e85e364bb5ff324533f2",
+    "size": 805
+  },
+  {
+    "path": "ui/chrome/check_on.png",
+    "sha256": "a88dd6419e18373a7777fa162965f692c22800565cd795d78bd4467a972ff06c",
+    "size": 1455
+  },
+  {
+    "path": "ui/chrome/close_medallion.png",
+    "sha256": "27d586c4da2e447993d17cee4ec8e6ea860c5ca2703d52bda8fd1d667a2721f5",
+    "size": 32576
+  },
+  {
+    "path": "ui/chrome/combo_chevron.png",
+    "sha256": "15f3d8d13f6e885aec8691779c7534ad95879ff46860eef33d4aabbdf0d2c1a1",
+    "size": 1339
+  },
+  {
+    "path": "ui/chrome/combo_disabled.png",
+    "sha256": "0f94dd1a9b01d872f1141a55e8a24d110a4714659b75639c37943f4d432c59bb",
+    "size": 1248
+  },
+  {
+    "path": "ui/chrome/combo_hover.png",
+    "sha256": "5949f729ea1d3148f5a487cdfed777c2abf67cfe5c9146895808dd67ccec1191",
+    "size": 1231
+  },
+  {
+    "path": "ui/chrome/combo_normal.png",
+    "sha256": "0eafd43b08b7ca8957c164f0708d7ba33fcdaf2ce8829062ba3ee664dcf608de",
+    "size": 1315
+  },
+  {
+    "path": "ui/chrome/combo_pressed.png",
+    "sha256": "9a0b8237d9889c69fe9603ef75c9acf17b7c4c7fa75b700972ba0196c32dc249",
+    "size": 1289
+  },
+  {
+    "path": "ui/chrome/compass_knob.png",
+    "sha256": "7e5c41b576e2a125c7a5f8d2f389d31f6bd05a014ad50814a49cc7a217b64fe5",
+    "size": 3050
+  },
+  {
+    "path": "ui/chrome/google_mark.png",
+    "sha256": "465222274694cc88607bd3fa0ac7bb6ed43dc0963d5babd328325becd752548b",
+    "size": 597
+  },
+  {
+    "path": "ui/chrome/hud_level_plaque.png",
+    "sha256": "55f284a106a9732cfd3918cfe896876c616254815cf53e0afa6d8b60307d27d9",
+    "size": 3235
+  },
+  {
+    "path": "ui/chrome/hud_portrait_bg.png",
+    "sha256": "015afaaa9e550d8c3f2fc0d77c1cdc8b8b084dfb79a67fe53b5df2a2691e03e2",
+    "size": 12569
+  },
+  {
+    "path": "ui/chrome/hud_portrait_frame.png",
+    "sha256": "880895f8ef53fd9cb8e266b1973c7515c54cfea9ebb73eaf027c6f60125a565f",
+    "size": 8830
+  },
+  {
+    "path": "ui/chrome/hud_round.png",
+    "sha256": "4ccf233a77d05d68f393d289a116314bbd4da7d73e53ff609ee64d8763a478a8",
+    "size": 4036
+  },
+  {
+    "path": "ui/chrome/hud_round_empty.png",
+    "sha256": "e6f3eef45254cddcc0b9c6f2aba56323e042b4c174d44ebf01094070b6cdea4d",
+    "size": 4006
+  },
+  {
+    "path": "ui/chrome/hud_round_lit.png",
+    "sha256": "fedc4f99f2e0223fc6ca816416438de9dd576d9356cd687094a3eee06e280549",
+    "size": 4110
+  },
+  {
+    "path": "ui/chrome/hud_vitals_tray.png",
+    "sha256": "6787c472e0531e148d7711f0d6e3d250103af04b6398a5c816e5f9c94f123565",
+    "size": 4524
+  },
+  {
+    "path": "ui/chrome/input_focus.png",
+    "sha256": "9906552b34fe729f23b6940dad01e47886d05ac991b409beee1fe264d977a05f",
+    "size": 1308
+  },
+  {
+    "path": "ui/chrome/input_normal.png",
+    "sha256": "a0974b9be0a95bc0f31e130269ea1d389a90ea6f474a847c35cebec0711e9787",
+    "size": 1424
+  },
+  {
+    "path": "ui/chrome/input_readonly.png",
+    "sha256": "f927f7fe5970cc8806aa3a2c8462d79725b1b876484a9bc1a9ca7933de6508a1",
+    "size": 1096
+  },
+  {
+    "path": "ui/chrome/leaf_corner.png",
+    "sha256": "3602a416e09d4b16e051ec64c23b6978423ce271c8e6a7e465f0a354e80ae7b3",
+    "size": 17062
+  },
+  {
+    "path": "ui/chrome/panel_body.png",
+    "sha256": "182560e5b9406f082c8e53c400545699ed6c190fe7a655fe7aaf3978fdac105c",
+    "size": 2831
+  },
+  {
+    "path": "ui/chrome/panel_frame.png",
+    "sha256": "25ee8276787084d0b102b2943272e1027b3e578b23020c715577aa3bee170cc8",
+    "size": 3792
+  },
+  {
+    "path": "ui/chrome/popup_check.png",
+    "sha256": "de4b73290fb9d03075e97d54f915c2c9991ac38bd259a8b0e5cf78d9929fa2b5",
+    "size": 822
+  },
+  {
+    "path": "ui/chrome/popup_hover.png",
+    "sha256": "3ae31d5f6759172d98114469119b452828e4bfbb886d8cddff5322b37034d64a",
+    "size": 841
+  },
+  {
+    "path": "ui/chrome/popup_panel.png",
+    "sha256": "0ce40440abf2c9f0b2115863008b2457feac2233b6d79bac053423ca686956a6",
+    "size": 3207
+  },
+  {
+    "path": "ui/chrome/scroll_thumb_h.png",
+    "sha256": "4b3c1781efe54af83553bed1355faca64ffd39c3f1522ded43a895caf388fa9d",
+    "size": 930
+  },
+  {
+    "path": "ui/chrome/scroll_thumb_h_hover.png",
+    "sha256": "6b39fce2d501f7a19d32bdede42e8d49da356afe79be57bcb9f7a4c9872b1c98",
+    "size": 866
+  },
+  {
+    "path": "ui/chrome/scroll_thumb_v.png",
+    "sha256": "95c8c8d904e08375b5f31a639ab6be1e48863ab177fb6acafd66cffa84901f98",
+    "size": 832
+  },
+  {
+    "path": "ui/chrome/scroll_thumb_v_hover.png",
+    "sha256": "3b574b96e24b4c518c4a2be03a5c8987810bd72500b5dc1e9d745ea58ae8a8f5",
+    "size": 838
+  },
+  {
+    "path": "ui/chrome/scroll_track_h.png",
+    "sha256": "11d70c50703e44adc22b11ef96560f53c15f63ecd9ca1a1c370d9d6e0e0aa9a8",
+    "size": 742
+  },
+  {
+    "path": "ui/chrome/scroll_track_v.png",
+    "sha256": "383690967212c12f6a40eb8d247e838dbe8a04b29aadd817575c043b6b3ec939",
+    "size": 680
+  },
+  {
+    "path": "ui/chrome/side_tab_active.png",
+    "sha256": "bb30fa0d1afa88075ef8e1b8921a5ab8513aaa5cd3d051b7ff7af027d362c6cd",
+    "size": 776
+  },
+  {
+    "path": "ui/chrome/side_tab_hover.png",
+    "sha256": "e132dc3298657291661a8df16a99fa13c4cbc18069f051e67d6b081fa7948052",
+    "size": 960
+  },
+  {
+    "path": "ui/chrome/side_tab_inactive.png",
+    "sha256": "f3514fbf72a16284cb89cee9b8cd33457b97146a3f48b221ad3da57ba8c2549f",
+    "size": 824
+  },
+  {
+    "path": "ui/chrome/slider_fill.png",
+    "sha256": "c3e97700299133e870cad6b05325b4a6d8e264d33dd8ef919dc2206d499f25a6",
+    "size": 529
+  },
+  {
+    "path": "ui/chrome/slider_track.png",
+    "sha256": "f19278ad91a640604d29ade3ede2b48ff15746da6368fca5b3a7c40599c39386",
+    "size": 1262
+  },
+  {
+    "path": "ui/chrome/slot_locked.png",
+    "sha256": "d78fc473862ba1e6c15f872b1906b062c820741ab2f97301753398b8a6b37d41",
+    "size": 2400
+  },
+  {
+    "path": "ui/chrome/slot_normal.png",
+    "sha256": "4aa4a5a8f4da2f86c2cc13fbe120da3855fa2b9e2492cc49b002705b04df2a99",
+    "size": 2902
+  },
+  {
+    "path": "ui/chrome/slot_selected.png",
+    "sha256": "bd9f1e75bc4bd405449fdec4244f2ff573e13dbb2b553cc939ef81e33ce522b5",
+    "size": 3003
+  },
+  {
+    "path": "ui/chrome/step_arrow.png",
+    "sha256": "a093f0520e4624446daeff28fc4fde3b998ff2ef833d9bebd79bf1d85327f20f",
+    "size": 670
+  },
+  {
+    "path": "ui/chrome/switch_knob.png",
+    "sha256": "866582e3cc1781a12d53256132a8d0ba198d857d0ac416ef37448a1cca9b75ea",
+    "size": 1322
+  },
+  {
+    "path": "ui/chrome/switch_off.png",
+    "sha256": "47cddf1fe97243d1f6351bc65a274562575c713ecb1ab49292d2609bc7a9c4f9",
+    "size": 1925
+  },
+  {
+    "path": "ui/chrome/switch_on.png",
+    "sha256": "aee9700e958cf884f088d706e22ec6de1a16b758d720c7b10d4e9eb447bc2e9e",
+    "size": 1995
+  },
+  {
+    "path": "ui/chrome/tab_active.png",
+    "sha256": "fb5f13922a36bdb07c5cf9dd88f49b89843bb15c4d18f1f7c576108585d6b74f",
+    "size": 954
+  },
+  {
+    "path": "ui/chrome/tab_hover.png",
+    "sha256": "5a1b3eaec4dce796f4c8b9c6cb39159625dd2e820628b6d6483c5cc6db2878ac",
+    "size": 1085
+  },
+  {
+    "path": "ui/chrome/tab_inactive.png",
+    "sha256": "0d176cf091717fc7c0d7a8534733ad9a96f5b327a573b1437ce219ec173c9227",
+    "size": 936
+  },
+  {
+    "path": "ui/chrome/title_bar.png",
+    "sha256": "ecb93c26c8d0ba3a9d84f84a30a115ee2ceb488078ce860fbeb3b91864281264",
+    "size": 1330
+  },
+  {
+    "path": "ui/chrome/tooltip_panel.png",
+    "sha256": "7918e24cc5c5677c31d96825cc2206a33c688cda8d1a7f50e49ed56927187d5a",
+    "size": 2439
+  },
+  {
+    "path": "ui/login_background.png",
+    "sha256": "98962cb7548cc34e2ee108c72b28e37575cad9e011fe5b4527079ce76df1fe7b",
+    "size": 1452721
+  },
+  {
+    "path": "ui/login_background_portrait.png",
+    "sha256": "206a0b1f39917878da5a3815fef31d6d45851f0212bf34edcca8261ff6dad4ef",
+    "size": 1386482
   }
 ]
