@@ -29808,5 +29808,15 @@
     "path": "ui/login_background_portrait.png",
     "sha256": "206a0b1f39917878da5a3815fef31d6d45851f0212bf34edcca8261ff6dad4ef",
     "size": 1386482
+  },
+  {
+    "path": "ui/login_background.png",
+    "sha256": "09986b8ba4adf93687e5891d8f9c52c7ff76a01683c36d13a48ca212ae31e374",
+    "size": 1625707
+  },
+  {
+    "path": "ui/login_background_portrait.png",
+    "sha256": "cf19c6570b099dd447a1690654e33d52df73b3fbc54f80f45cbe27ee33e7af5b",
+    "size": 1608651
   }
 ]
