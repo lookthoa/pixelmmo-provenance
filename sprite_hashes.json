@@ -29823,5 +29823,20 @@
     "path": "items/icon3d/starter_house_level_1.png",
     "sha256": "8ef1fb73c839e4ba669ccd25eeaf7922bc39fbf5e0d4c8b2246336bc27359829",
     "size": 6792
+  },
+  {
+    "path": "ui/game_logo.png",
+    "sha256": "efe43afe69fe685f91d0919f61b24da09e465673a1a52d17a19194e484369c59",
+    "size": 250271
+  },
+  {
+    "path": "ui/login_background.png",
+    "sha256": "52c558e7c4cedbe2d1f36a8074f20943e91d7ea6bbde4c6b7650d6cceb280387",
+    "size": 1637300
+  },
+  {
+    "path": "ui/login_background_portrait.png",
+    "sha256": "24e876dee98e7dc207d4da231e42193b1589a248b8dc3a9debdb06c442b08825",
+    "size": 1678364
   }
 ]
