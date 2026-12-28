@@ -29838,5 +29838,10 @@
     "path": "ui/login_background_portrait.png",
     "sha256": "24e876dee98e7dc207d4da231e42193b1589a248b8dc3a9debdb06c442b08825",
     "size": 1678364
+  },
+  {
+    "path": "uploaded/trees/tree_meshy_cartoon.png",
+    "sha256": "30eaf15eee46eb970cc6e0bc846519511d39b2f9f0185289d1553675e22fe18c",
+    "size": 30238
   }
 ]
